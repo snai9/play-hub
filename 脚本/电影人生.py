@@ -900,8 +900,8 @@ class Spider(Spider):
 
 
 # ---- TVBox 本地线路过滤（自动生成，勿改） ----
-_TVBOX_DROP_LINES = []
-_TVBOX_LINE_ORDER = ["极速M3U8"]
+_TVBOX_DROP_LINES = ["魔都M3U8"]
+_TVBOX_LINE_ORDER = ["电影天堂", "rym3u8", "魔都M3U8", "量子M3U8", "1080资源", "非凡M3U8", "xiguam3u8"]
 _TVBOX_DROP_SUB = []
 _TVBOX_ORDER_SUB = []
 _TVBOX_SINK_SUB = []
