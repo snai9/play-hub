@@ -390,8 +390,8 @@ class Spider(Spider):
 
 
 # ---- TVBox 本地线路过滤（自动生成，勿改） ----
-_TVBOX_DROP_LINES = []
-_TVBOX_LINE_ORDER = ["无水印资源", "如意资源", "ikun资源", "西瓜资源", "量子资源"]
+_TVBOX_DROP_LINES = ["暴风资源"]
+_TVBOX_LINE_ORDER = ["无水印资源", "暴风资源", "1080zyk", "索尼资源", "电影天堂资源", "无尽资源", "非凡资源", "牛牛资源", "最大资源"]
 _TVBOX_DROP_SUB = []
 _TVBOX_ORDER_SUB = []
 _TVBOX_SINK_SUB = []
