@@ -213,8 +213,8 @@ class Spider(_BaseSpider):
 
 
 # ---- TVBox 本地线路过滤（自动生成，勿改） ----
-_TVBOX_DROP_LINES = ["HD(IK)", "HD(LY)", "光速(GS)", "樱花(YH)", "速博(SUBO)"]
-_TVBOX_LINE_ORDER = ["默认", "金鹰2(JY)", "红牛(HN)", "HD(IK)", "樱花(YH)", "HD(SN)", "非凡(FF)", "U酷(UKU)", "HD(LY)", "速博(SUBO)", "光速(GS)"]
+_TVBOX_DROP_LINES = ["HD(IK)", "HD(LY)", "樱花(YH)"]
+_TVBOX_LINE_ORDER = ["默认", "金鹰2(JY)", "红牛(HN)", "光速(GS)", "速博(SUBO)", "HD(IK)", "樱花(YH)", "HD(LY)", "HD(SN)", "非凡(FF)", "U酷(UKU)"]
 _TVBOX_DROP_SUB = []
 _TVBOX_ORDER_SUB = []
 _TVBOX_SINK_SUB = []

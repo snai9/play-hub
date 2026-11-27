@@ -750,7 +750,7 @@ class Spider(Spider):
 
 
 # ---- TVBox 本地线路过滤（自动生成，勿改） ----
-_TVBOX_DROP_LINES = ["daqi"]
+_TVBOX_DROP_LINES = []
 _TVBOX_LINE_ORDER = ["备用", "非凡", "高清", "量子", "索尼", "daqi"]
 _TVBOX_DROP_SUB = []
 _TVBOX_ORDER_SUB = []
