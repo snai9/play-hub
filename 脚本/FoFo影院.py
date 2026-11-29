@@ -484,8 +484,8 @@ class Spider(Spider):
 
 
 # ---- TVBox 本地线路过滤（自动生成，勿改） ----
-_TVBOX_DROP_LINES = []
-_TVBOX_LINE_ORDER = ["如意(20)", "无尽(20)", "优质(20)", "天堂(20)", "量子(20)"]
+_TVBOX_DROP_LINES = ["光速(20)", "新浪(20)"]
+_TVBOX_LINE_ORDER = ["金鹰(20)", "如意(20)", "量子(20)", "光速(20)", "新浪(20)"]
 _TVBOX_DROP_SUB = []
 _TVBOX_ORDER_SUB = []
 _TVBOX_SINK_SUB = []

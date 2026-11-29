@@ -350,8 +350,8 @@ class Spider(BaseSpider):
 
 
 # ---- TVBox 本地线路过滤（自动生成，勿改） ----
-_TVBOX_DROP_LINES = []
-_TVBOX_LINE_ORDER = ["极速高清", "极速蓝光-R", "极速蓝光-b", "超清线路-dy", "极速蓝光-s", "超清线路3"]
+_TVBOX_DROP_LINES = ["极速蓝光", "极速蓝光- js", "超清线路1", "超清蓝光-3"]
+_TVBOX_LINE_ORDER = ["极速高清", "极速蓝光-R", "极速蓝光", "超清蓝光-3", "极速蓝光-b", "超清线路-dy", "极速蓝光-s", "超清线路1", "极速蓝光- js"]
 _TVBOX_DROP_SUB = []
 _TVBOX_ORDER_SUB = []
 _TVBOX_SINK_SUB = []
