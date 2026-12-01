@@ -636,7 +636,7 @@ class Spider(Spider):
 
 # ---- TVBox 本地线路过滤（自动生成，勿改） ----
 _TVBOX_DROP_LINES = ["BYun", "DYun", "GYun", "XLYun"]
-_TVBOX_LINE_ORDER = ["JYun", "DYun", "DTYun", "NYun", "BYun", "WYun", "SYun", "Uyun", "GYun", "XLYun", "BYun"]
+_TVBOX_LINE_ORDER = ["JYun", "DYun", "DTYun", "BYun", "SYun", "SZyun", "ZYun", "FYun", "GYun", "XLYun", "BYun"]
 _TVBOX_DROP_SUB = []
 _TVBOX_ORDER_SUB = []
 _TVBOX_SINK_SUB = []
