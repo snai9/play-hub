@@ -390,8 +390,8 @@ class Spider(Spider):
 
 
 # ---- TVBox 本地线路过滤（自动生成，勿改） ----
-_TVBOX_DROP_LINES = ["1080P-官方R", "新浪资源", "极速资源", "爱奇艺", "豪华资源", "魔都资源"]
-_TVBOX_LINE_ORDER = ["红牛资源", "无水印资源", "1080P-官方R", "爱奇艺", "魔都资源", "西瓜资源", "1080zyk", "暴风资源", "新浪资源", "极速资源", "豪华资源"]
+_TVBOX_DROP_LINES = ["新浪资源"]
+_TVBOX_LINE_ORDER = ["红牛资源", "1080P-专享U", "海外-官方C", "腾讯视频", "专享4K-Y", "4K海外-官方C", "新浪资源"]
 _TVBOX_DROP_SUB = []
 _TVBOX_ORDER_SUB = []
 _TVBOX_SINK_SUB = []
