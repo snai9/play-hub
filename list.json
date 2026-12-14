@@ -23,64 +23,34 @@
             "api": "./脚本/追影.py"
         },
         {
-            "key": "wzxxcz_79f922ea6c5f",
-            "name": "BadNews",
+            "key": "wzxxcz_374955c732e9",
+            "name": "Pornhub",
             "type": 3,
-            "api": "./脚本/BadNews.py"
+            "api": "./脚本/Pornhub.py"
         },
         {
-            "key": "wzxxcz_8f85174e51cb",
-            "name": "豆花电影网",
+            "key": "wzxxcz_69e192eb58e4",
+            "name": "shunvhui",
             "type": 3,
-            "api": "./脚本/豆花电影网.py"
+            "api": "./脚本/shunvhui.py"
         },
         {
-            "key": "wzxxcz_bbed5965d583",
-            "name": "多多影视",
+            "key": "wzxxcz_4689dafa06ff",
+            "name": "aigua",
             "type": 3,
-            "api": "./脚本/多多影视.py"
+            "api": "./脚本/aigua.py"
         },
         {
-            "key": "wzxxcz_fc0568b2bb6b",
-            "name": "AI搜剧",
+            "key": "wzxxcz_b1f98896ad2b",
+            "name": "独播库",
             "type": 3,
-            "api": "./脚本/AI搜剧.py"
+            "api": "./脚本/综/独播库.py"
         },
         {
-            "key": "wzxxcz_9a06c1126986",
-            "name": "麒麟影视 (3)",
+            "key": "wzxxcz_debace9449e1",
+            "name": "洛雪TV",
             "type": 3,
-            "api": "./脚本/麒麟影视 (3).py"
-        },
-        {
-            "key": "wzxxcz_b8e9eee764e4",
-            "name": "看剧AI19",
-            "type": 3,
-            "api": "./脚本/看剧AI19.py"
-        },
-        {
-            "key": "wzxxcz_5be0d200eb85",
-            "name": "Gimy劇迷",
-            "type": 3,
-            "api": "./脚本/Gimy劇迷.py"
-        },
-        {
-            "key": "wzxxcz_6cdd06cd7473",
-            "name": "追剧达人",
-            "type": 3,
-            "api": "./脚本/追剧达人.py"
-        },
-        {
-            "key": "wzxxcz_ba00ddcdf2c4",
-            "name": "麒麟影视",
-            "type": 3,
-            "api": "./脚本/麒麟影视.py"
-        },
-        {
-            "key": "wzxxcz_50309bd7a97a",
-            "name": "美剧侠",
-            "type": 3,
-            "api": "./脚本/美剧侠.py"
+            "api": "./脚本/洛雪TV.py"
         },
         {
             "key": "wzxxcz_217794c4c451",
@@ -89,22 +59,10 @@
             "api": "./脚本/金牌蓝兔子.py"
         },
         {
-            "key": "wzxxcz_25e95ee2a37d",
-            "name": "51吃瓜fix",
+            "key": "wzxxcz_74736a7fce26",
+            "name": "MiaoKan4K",
             "type": 3,
-            "api": "./脚本/51吃瓜fix.py"
-        },
-        {
-            "key": "wzxxcz_ea4c53e84d5d",
-            "name": "分享者新视讯",
-            "type": 3,
-            "api": "./脚本/分享者新视讯.py"
-        },
-        {
-            "key": "wzxxcz_71f3f8027f38",
-            "name": "华视界",
-            "type": 3,
-            "api": "./脚本/华视界.py"
+            "api": "./脚本/MiaoKan4K.py"
         },
         {
             "key": "wzxxcz_73270bd898ec",
@@ -119,34 +77,40 @@
             "api": "./脚本/华视影院.py"
         },
         {
-            "key": "wzxxcz_ccdb6dbbf62a",
-            "name": "绿果鉴_瑟瑟",
+            "key": "wzxxcz_fdf9a3930b9b",
+            "name": "分享者小苹果",
             "type": 3,
-            "api": "./脚本/绿果鉴_瑟瑟.py"
+            "api": "./脚本/分享者小苹果.py"
         },
         {
-            "key": "wzxxcz_b9d3bc909f53",
-            "name": "分享者牛牛",
+            "key": "wzxxcz_d57830bd980b",
+            "name": "河豚1",
             "type": 3,
-            "api": "./脚本/分享者牛牛.py"
+            "api": "./脚本/河豚1.py"
         },
         {
-            "key": "wzxxcz_a7e07c2876fc",
-            "name": "开端影视",
+            "key": "wzxxcz_ea4c53e84d5d",
+            "name": "分享者新视讯",
             "type": 3,
-            "api": "./脚本/开端影视.py"
+            "api": "./脚本/分享者新视讯.py"
         },
         {
-            "key": "wzxxcz_518a5850f2f6",
-            "name": "看剧ai1",
+            "key": "wzxxcz_2c62e818e467",
+            "name": "分享者mino",
             "type": 3,
-            "api": "./脚本/看剧ai1.py"
+            "api": "./脚本/分享者mino.py"
         },
         {
-            "key": "wzxxcz_8f8e75196f06",
-            "name": "EcoHub影视",
+            "key": "wzxxcz_1701585ea278",
+            "name": "河豚",
             "type": 3,
-            "api": "./脚本/EcoHub影视🍀TG @hshsjk9.py"
+            "api": "./脚本/河豚.py"
+        },
+        {
+            "key": "wzxxcz_be50d9b607f5",
+            "name": "分享者华谊",
+            "type": 3,
+            "api": "./脚本/分享者华谊.py"
         },
         {
             "key": "wzxxcz_88aa6c4b0b48",
@@ -294,11 +258,7 @@
                 "有趣",
                 "有趣",
                 "英皇体育",
-                "全中文AV在线",
-                "澳门皇冠赌场",
                 "哥哥快来",
-                "美女荷官",
-                "裸聊",
                 "新片首发",
                 "UUE29"
             ]
